@@ -1,0 +1,67 @@
+1.check install or not
+    node --version
+2.install react
+    npm install vite@latest
+    npm create vite@latest
+    set project name as our own(like react-app)
+    select a framework that shows...react then enter
+    select a variant that shows...Javascript then enter
+3.install the npm
+    npm install
+    npm run dev (it gives the local host..http://localhost:5174/....paste it into google)
+START OUR PROJECT......
+1.i will create a file in src folder
+    Name as navbar.jsx (jsx-javascript & Xml)
+    App.jsx add our navbar
+    index.html--main.jsx--app.jsx--navbar.jsx
+    <Navbar><Navbar/> instead of this <Navbar/>(This is self closing tag)
+2.Add another component,course.jsx
+    That also add app.jsx
+    then it shows error,bcoz 2 components are same file,so we add empty tag ( <></> )
+3.In react class doesn't use,instead of className
+4.In react style.css was common for all,if we want to style single file
+    We create a folder and drag the file into that folder,create separate course.module.css
+    then type....import styles from './Course.module.css' and <div className={styles.card}>
+5.Internal CSS ,write after function
+    const styles ={
+        backgroundColor : "green",
+    }     <div style={styles}>
+6.If we want to add image
+    first store in assest
+    import surya from './assets/surya.jpg'
+    <img src={surya} alt="" />  (the image name as same here)
+7.if incase any image is missing,then add this command in course.jsx
+    Course.defaultProps={
+    image : html
+    }
+8.Install Prop-types
+    npm install prop-types
+    npm run dev
+9.Conditional Rendering
+    Means using if-else statement in course.jsx and show={true} in app.jsx
+    if we enter show={true},it shows the image or excutes else statement
+    Use if else statement orelse use this
+      -props.name && <div className="card"> 
+10.Sorting and Filtering
+   SORT
+    courses.sort((x,y) => x.price-y.price)...this is sorted ascending order 
+    courses.sort((x,y) => y.price-x.price)....descending order
+   FILTER
+    const vfmCourses = courses.filter((course)=>course.price<200)..this is comment
+    const coursesList = vfmCourses.map((course,index)=> ...use here also same name,vfmcourses
+11.Output seen in VS
+    shift + ctrl + P
+    simple browser show then paste the local url
+12.Click event
+    Apply Discount with 20%
+    function BuyCourse(discount){
+        console.log(props.name,"purchased with",discount,"% discount");
+    }
+    <button onClick={(event)=> {BuyCourse(20);console.log(event)}}>Buy Now</button>
+13.Hooks
+    
+
+   
+
+
+
